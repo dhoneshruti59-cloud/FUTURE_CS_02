@@ -33,9 +33,8 @@ def analyze_email(email_text):
         print("-", finding)
 
 
-sample_email = """
-URGENT! Verify your account password.
-Click here to claim your prize.
-"""
+print("=== Phishing Email Detector ===")
+print("Paste email text below.")
+email = input("Email: ")
 
-analyze_email(sample_email)
+analyze_email(email)
