@@ -1,0 +1,15 @@
+Task 2 – Phishing Email Detection
+
+Test Case 1:
+Input: URGENT! Verify your account password.
+Click here to claim your prize.
+
+Output: Classification: Suspicious
+
+Test Case 2:
+Input: Your college assignment submission was received successfully.
+
+Output: No strong phishing indicators found.
+
+Result:
+Both test cases executed successfully.
